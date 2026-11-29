@@ -142,21 +142,12 @@ Designed, built and deployed end to end: Django, PostgreSQL, Docker, GitHub Acti
 
 ## GitHub Contributions
 
-<table>
-  <tr>
-    <td>
-      <a href="https://github.com/anuraghazra/github-readme-stats"><img src="https://github-readme-stats.vercel.app/api?username=LudovicGardy&hide_border=true&show_icons=true" alt="LudovicGardy GitHub Stats" /></a>
-    </td>
-    <td>
-      <a href="https://github.com/anuraghazra/github-readme-stats"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LudovicGardy&hide_border=true&langs_count=8&layout=compact" alt="Top Languages" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan=2 align="center">
-      <a href="https://github.com/DenverCoder1/github-readme-streak-stats"><img src="https://streak-stats.demolab.com?user=LudovicGardy&hide_border=true&background=f6f8fa&currStreakLabel=000000&date_format=j%20M%5B%20Y%5D" alt="LudovicGardy GitHub Streak Stats" /></a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/DenverCoder1/github-readme-streak-stats"><img src="https://streak-stats.demolab.com?user=LudovicGardy&hide_border=true&background=f6f8fa&currStreakLabel=000000&date_format=j%20M%5B%20Y%5D" alt="LudovicGardy GitHub Streak Stats" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/anuraghazra/github-readme-stats"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LudovicGardy&hide_border=true&langs_count=8&layout=compact" alt="Top Languages" /></a>
+</p>
 
 ## Find me
 
