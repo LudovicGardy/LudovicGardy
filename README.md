@@ -5,7 +5,7 @@ I take models from the first question to production, and I build them so that th
 
 Ten years of data science, five of them spent industrializing models for large groups, SMEs and startups. I come from research: during my PhD (CNRS · ENAC · Toulouse University Hospital) I invented Halyzia (formerly Ladybird), a deep learning detector of rare epileptic biomarkers in intracerebral EEG, 30 times faster than conventional methods, clinically validated on more than 50 patients by 5 neurologists, then transferred to a MedTech startup.
 
-Since 2023 I work through my own company. Highlights: two and a half years at an agri-food group deploying predictive models and constrained-optimization recommendations across 8 industrial sites (Databricks, MLflow, Azure DevOps), with the gain measured by a controlled field experiment; a legal RAG assistant over tens of thousands of documents; and in 2026, a series of web apps I design, build, secure and host myself, shown below.
+Since 2023 I work through my own company. Highlights: two and a half years at an agri-food group deploying predictive models and constrained-optimization recommendations across 8 industrial sites (Databricks, MLflow, Azure DevOps), with the gain measured by a controlled field experiment; a legal RAG assistant over tens of thousands of documents; and a series of web apps I design, build, secure and host myself, shown below.
 
 **What I bring to a team**
 
@@ -18,7 +18,7 @@ Want to work together? Reach me on [LinkedIn](https://www.linkedin.com/in/ludovi
 
 ## Projects
 
-### 🚀 Production apps (2026)
+### 🚀 Production apps
 
 Designed, built and deployed end to end: Django, PostgreSQL, Docker, GitHub Actions, hosted on my own servers. The source code is private; live demos are linked where they are public.
 
