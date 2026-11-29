@@ -1,18 +1,74 @@
-# <span style="color: rgb(200,150,250);">Ludovic G.</span> | Data Science for Strategic Innovation
+# Ludovic Gardy | Senior Data Scientist & MLOps Engineer
 
-Freelance Data Scientist dedicated to converting data into strategic business insights. My professional journey is fueled by a commitment to advanced scientific knowledge and technical proficiency, ensuring precise and efficient data handling at all levels.
+**Freelance · PhD in signal processing and machine learning · Sotis AI.**
+I take models from the first question to production, and I build them so that the people who use them adopt them and the teams who inherit them can maintain them.
 
-Initially serving public health research, I spent several years developing software that combines AI with data engineering and interactive visualization (Ladybird | Halyzia©), now patented ([Brevet: FR3128111](https://data.inpi.fr/brevets/FR3128111)) and utilized by a French deep-tech startup (@Avrio MedTech). 
+Ten years of data science, five of them spent industrializing models for large groups, SMEs and startups. I come from research: during my PhD (CNRS · ENAC · Toulouse University Hospital) I invented Halyzia (formerly Ladybird), a deep learning detector of rare epileptic biomarkers in intracerebral EEG, 30 times faster than conventional methods, clinically validated on more than 50 patients by 5 neurologists, then transferred to a MedTech startup.
 
-Over the years, I have learned to blend versatility with deep expertise to deliver impactful solutions to unsolved problems and optimize existing ones for greater efficiency. With extensive experience on numerous projects both before and after founding my company (@Sotis A.I.), I now operate as a freelance data scientist, providing expertise to businesses in need. 
+Since 2023 I work through my own company. Highlights: two and a half years at an agri-food group deploying predictive models and constrained-optimization recommendations across 8 industrial sites (Databricks, MLflow, Azure DevOps), with the gain measured by a controlled field experiment; a legal RAG assistant over tens of thousands of documents; and in 2026, a series of web apps I design, build, secure and host myself, shown below.
 
-Researcher, engineer but above all man of action and perpetual learner, I uncover value in data, no matter the complexity. From analyzing basic trends to optimizing data infrastructure and developing cutting-edge technological solutions, I am driven by the potential for significant impact and value creation.
+**What I bring to a team**
 
-A brief summary of some publicly shareable projects I have developed is presented in the sections below.
+- **Research rigor, production habits.** Measurement defined before the model, results reported with their uncertainty, then pipelines, CI/CD and monitoring.
+- **Statistics at senior level.** Inference, experimental design, Bayesian modelling, meta-analysis, published in peer-reviewed journals.
+- **LLM systems with guardrails.** Hybrid retrieval, cited answers, measured abstention, capped costs.
+- **Tools that get adopted.** Built alongside neurologists and plant operators, not just delivered to them.
+
+Want to work together? Reach me on [LinkedIn](https://www.linkedin.com/in/ludovic-gardy/) or through [sotisai.com](https://www.sotisai.com).
 
 ## Projects
 
-### 🤖 Software, Algorithm & AI
+### 🚀 Production apps (2026)
+
+Designed, built and deployed end to end: Django, PostgreSQL, Docker, GitHub Actions, hosted on my own servers. The source code is private; live demos are linked where they are public.
+
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="25%">Project</th>
+      <th width="75%">Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><img src="images/apps/rag.jpg" alt="Document copilot (RAG)" style="width:100%;height:auto;display:block;"></td>
+      <td><strong><a href="https://rag.sotisai.com">Document Copilot: a RAG assistant that cites its sources</a></strong><br>Built in response to a hospital's specifications: it answers questions on validated procedures citing document, page and section, and it abstains when the corpus does not hold the answer. Hybrid retrieval (BM25 and embeddings), reranking, confidence score, document versions tracked. Measured guardrails: 18 out-of-corpus traps out of 19 rejected, no legitimate question lost (31 out of 32).<br><br>
+      🌐 Live demo: <a href="https://rag.sotisai.com">rag.sotisai.com</a></td>
+    </tr>
+    <tr>
+      <td><img src="images/apps/mlstudio.jpg" alt="Sotis ML Studio" style="width:100%;height:auto;display:block;"></td>
+      <td><strong><a href="https://mlstudio.sotisai.com">Sotis ML Studio: no-code machine learning, with its uncertainty</a></strong><br>From a dataset to a usable model without writing code: import, preparation, exploration, training, prediction. Prediction intervals (conformalized quantile regression, Bayesian models with PyMC), risk scoring, anomaly detection, SHAP explanations and a what-if simulator. 31 reference sessions checked against a known ground truth and retrained end to end by CI. scikit-learn, CatBoost, LightGBM, Optuna, DuckDB, Plotly.<br><br>
+      🌐 Live app: <a href="https://mlstudio.sotisai.com">mlstudio.sotisai.com</a></td>
+    </tr>
+    <tr>
+      <td><img src="images/apps/missions.jpg" alt="Sotis Missions" style="width:100%;height:auto;display:block;"></td>
+      <td><strong><a href="https://jobdar.sotisai.com">Sotis Missions: AI-scored freelance mission watch</a></strong><br>Hundreds of offers come in, a handful deserve attention. It collects freelance missions and tech jobs from about ten sources (robots.txt and rate limits respected), applies a free prefilter, then an LLM reads each offer against the CV and criteria written in plain language, scores it out of 100 and explains the score (Claude Haiku for triage, Sonnet for scoring, prompt caching). LLM spend is capped per account and overall. Kanban follow-up with reminders, invitation-only accounts.<br><br>
+      🌐 App: <a href="https://jobdar.sotisai.com">jobdar.sotisai.com</a> (on invitation)</td>
+    </tr>
+    <tr>
+      <td><img src="images/apps/mri_viewer.jpg" alt="3D MRI viewer" style="width:100%;height:auto;display:block;"></td>
+      <td><strong><a href="https://www.sotisai.com/medicalimg/">3D MRI Viewer: medical imaging in the browser</a></strong><br>A NIfTI viewer (MRI, brain atlases) that renders everything client side: the volume loads once, then zoom, windowing and colormaps respond instantly. Three synchronized slices, histogram equalization and CLAHE, RAS reorientation and automatic registration to MNI152 space. 12 atlases and a real MRI in free demo, no sign-up. FastAPI service (NiBabel, NumPy, SciPy) and Canvas rendering. Heir of the desktop viewer I built at CNRS in 2019 (<a href="https://github.com/LudovicGardy/ladybird_MRI">ladybird_MRI</a>).<br><br>
+      🌐 Live demo: <a href="https://www.sotisai.com/medicalimg/">sotisai.com/medicalimg</a></td>
+    </tr>
+    <tr>
+      <td><img src="images/apps/dirigeant.jpg" alt="Sotis Dirigeant" style="width:100%;height:auto;display:block;"></td>
+      <td><strong>Sotis Dirigeant: SASU or EURL, how much to pay yourself</strong><br>A simulator for French company owners: it searches the salary and dividends split that leaves the most net income, in both legal forms, and says which one wins, with the curve of net income and the thresholds that break it. Multi-year trajectories, social rights valued in euros, an AI assistant that knows the simulation, PDF export. Every rate shows its year and its official source.<br><br>
+      🔒 Not public yet</td>
+    </tr>
+    <tr>
+      <td><img src="images/apps/dataskills.jpg" alt="Sotis DataSkills" style="width:100%;height:auto;display:block;"></td>
+      <td><strong>Sotis DataSkills: the data scientist's everyday tools, step by step</strong><br>A course on the terminal, SQL, Git and Python: four modules, 35 chapters with exercises, solutions and quizzes, and a final project that goes from an empty folder to a repository published on GitHub. A sandbox runs Bash, SQL and Python directly in the browser through WebAssembly (just-bash, SQLite, Pyodide), with nothing executed server side.<br><br>
+      🔒 Not public yet</td>
+    </tr>
+    <tr>
+      <td><img src="images/apps/sttbench.jpg" alt="Speech-to-text bench" style="width:100%;height:auto;display:block;"></td>
+      <td><strong>Speech-to-text Bench: comparing speech recognition engines</strong><br>First milestone of a transcription tool: it transcribes audio (microphone, file or sample) with the chosen engine, model and quantization, and compares engines on speed, word error rate and domain terms recovered. Local engines (transcribe.cpp with Parakeet, Whisper, Canary, Qwen3-ASR; faster-whisper; mlx-whisper) and APIs (OpenAI, Mistral Voxtral). Runs in Docker on CPU or natively on Mac (Metal, MLX).<br><br>
+      🧪 MVP, in progress</td>
+    </tr>
+  </tbody>
+</table>
+
+### 🧠 Research software: signal processing & deep learning (Ladybird / Halyzia)
 
 <table width="100%">
   <thead>
@@ -24,19 +80,19 @@ A brief summary of some publicly shareable projects I have developed is presente
   <tbody>
     <tr>
       <td><img src="images/section1/image2.1.jpg" alt="ladybird_CNN" style="width:100%;height:auto;object-fit:fill; display:block;"></td>
-      <td><strong><a href="https://github.com/LudovicGardy/ladybird_CNN">Ladybird CNN</a></strong><br>This project showcases the algorithm used in the Ladybird software to detect pathological anomalies in epilepsy, with a series of real-world examples. The CNN was trained to recognize these signals on scalograms obtained from intracerebral EEG of epileptic patients. The code in this repository is subject to a patent and thus, no longer fully accessible. Please contact me, or the startup @Avrio MedTech, for more information.</td>
+      <td><strong><a href="https://github.com/LudovicGardy/ladybird_CNN">Ladybird CNN</a></strong><br>This project showcases the algorithm used in the Ladybird software to detect pathological anomalies in epilepsy, with a series of real-world examples. The CNN was trained to recognize these signals on scalograms obtained from intracerebral EEG of epileptic patients. Part of the code is no longer public since the method was transferred to the startup Avrio MedTech; contact me for more information.</td>
     </tr>
-      <tr>
+    <tr>
       <td><img src="images/section1/image3.jpg" alt="ladybird_performance_steps" style="width:100%;height:auto;object-fit:fill; display:block;"></td>
-      <td><strong><a href="https://github.com/LudovicGardy/ladybird_performance_steps">Ladybird Performances Metrics</a></strong><br>This work assesses the performance of the Ladybird method (CNN model & homemade algorithm), focusing on metrics like Sensitivity, Precision, and F-measure. Comparisons are made across anomaly levels (0, 5, 10, 15 dB) against other detectors on gold standard data.</td>
+      <td><strong><a href="https://github.com/LudovicGardy/ladybird_performance_steps">Ladybird Performance Metrics</a></strong><br>This work assesses the performance of the Ladybird method (CNN model & homemade algorithm), focusing on metrics like Sensitivity, Precision, and F-measure. Comparisons are made across anomaly levels (0, 5, 10, 15 dB) against other detectors on gold standard data.</td>
     </tr>
-      <tr>
+    <tr>
       <td><img src="images/section1/image1.png" alt="ladybird_CNN_weights" style="width:100%;height:auto;object-fit:cover;display:block;"></td>
-      <td><strong><a href="https://github.com/LudovicGardy/ladybird_CNN_weights">Ladybird CNN Classes Weights</a></strong><br>This project presents a separate study from the Ladybird software, focusing on the results of varying class weights (FR vs non-FR) during CNN training. Note: FR = Fast Ripple, a pathological brain oscillation in epilepsy.</td>
+      <td><strong><a href="https://github.com/LudovicGardy/ladybird_CNN_weights">Ladybird CNN Class Weights</a></strong><br>This project presents a separate study from the Ladybird software, focusing on the results of varying class weights (FR vs non-FR) during CNN training. Note: FR = Fast Ripple, a pathological brain oscillation in epilepsy.</td>
     </tr>
     <tr>
       <td><img src="images/section1/image6.png" alt="ladybird_converter_BIDS" style="width:100%;height:auto;object-fit:fill; display:block;"></td>
-      <td><strong><a href="https://github.com/LudovicGardy/ladybird_converter_BIDS">Ladybird BIDS Converter</a></strong><br>Data Engineering tool that converts EEG data into a <a href="https://bids.neuroimaging.io/">BIDS-like</a> structure to standardize the format and nomenclature of clinical EEG data from Neuralynx and Micromed systems​. More information about BIDS structure here.</td>
+      <td><strong><a href="https://github.com/LudovicGardy/ladybird_converter_BIDS">Ladybird BIDS Converter</a></strong><br>Data engineering tool that converts EEG data into a <a href="https://bids.neuroimaging.io/">BIDS-like</a> structure to standardize the format and nomenclature of clinical EEG data from Neuralynx and Micromed systems.</td>
     </tr>
     <tr>
       <td><img src="images/section1/image4.png" alt="convolutional_kernel_density_estimation" style="width:100%;height:auto;object-fit:fill; display:block;"></td>
@@ -48,70 +104,6 @@ A brief summary of some publicly shareable projects I have developed is presente
     </tr>
   </tbody>
 </table>
-
-### 📱 Deployed Python App
-
-<table width="100%">
-  <thead>
-    <tr>
-      <th width="25%">Project</th>
-      <th width="75%">Description</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><img src="images/section2/image1.png" alt="Ladybird 3D Medical Visualizer - Standalone Version" style="width:100%;height:auto;object-fit:fill; display:block;"></td>
-      <td><strong><a href="https://github.com/LudovicGardy/ladybird_MRI">Ladybird 3D Medical Visualizer - Standalone Version</a></strong><br>An application to visualize 3D medical images, including MRI and PET scans, with dynamic enhancement features to improve visual analysis​.<br><br> 
-      🌐 Use the web app: <a href="https://medviewer.sotisai.com">med-viewer.app</a></td>
-    </tr>
-    <tr>
-      <td><img src="images/section2/image2.0.png" alt="Sotis Immobilier" style="width:100%;height:auto;object-fit:fill; display:block;"></td>
-      <td><strong><a href="https://github.com/LudovicGardy/app_sotisimmo">Sotis Immobilier</a></strong><br>An application designed for French real estate management, providing tools for property listing, analysis, and market insights​.<br><br>
-      🌐 Use the web app: <a href="https://immo.sotisai.com">sotisimmo.app</a></td>
-    </tr>
-    <tr>
-      <td><img src="images/section2/image5.2.png" alt="Business Status" style="width:100%;height:auto;object-fit:fill; display:block;"></td>
-      <td><strong><a href="https://github.com/LudovicGardy/app_business_status">Business Status</a></strong><br>If you are a French entrepreneur, you have likely wondered about the best legal status for your company or the one that maximizes your income. This app offers a guide to different legal structures, comparing benefits and tax implications, and provides personalized recommendations. <br><br> 
-      🌐 Use the web app: <a href="https://choisirmasociete.sotisai.com">business-status.app</a></td>
-    </tr>
-    <tr>
-      <td><img src="images/section2/image6.png" alt="Team Picker" style="width:100%;height:auto;object-fit:fill; display:block;"></td>
-      <td><strong><a href="https://github.com/LudovicGardy/app_teampicker">Team Picker</a></strong><br>An app designed to randomly select a team member from a group, with features to choose the team, add or remove members. <br><br> 
-      🌐 Use the web app: <a href="https://teampicker.sotisai.com">team-picker.app</a></td>
-    </tr>
-  </tbody>
-</table>
-
-### 📱 Non-deployed Python App
-
-<table width="100%">
-  <thead>
-    <tr>
-      <th width="25%">Project</th>
-      <th width="75%">Description</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><img src="images/section2/image0.1.png" alt="The Game of Life" style="width:100%;height:auto;object-fit:fill; display:block;"></td>
-      <td><strong><a href="https://github.com/LudovicGardy/game_of_life">The Game of Life</a></strong><br>The Game of Life is a cellular automaton created by John Conway, where simple rules determine the evolution of cells on a grid, leading to complex and often unpredictable patterns.</td>
-    </tr>
-    </tr>
-    <tr>
-      <td><img src="images/section2/image3.0.png" alt="Let's Dine" style="width:100%;height:auto;"></td>
-      <td><strong><a href="https://github.com/LudovicGardy/app_lets_have_dinner">Let's Dine</a></strong><br>A dining recommendation app that suggests meals and restaurants based on the user's geographical location (longitude and latitude).</td>
-    </tr>
-      <tr>
-      <td><img src="images/section2/image5.1.png" alt="SCI Strategy" style="width:100%;height:auto;object-fit:fill; display:block;"></td>
-      <td><strong><a href="https://github.com/LudovicGardy/app_immo_sci_vs_perso">SCI Strategy</a></strong><br>This application compares two investment options for purchasing real estate as the president of a company. We compare two options: personal purchase by dividends received from a SASU or professional purchase in Holding + SCI.</td>
-    </tr>
-    <tr>
-      <td><img src="images/section2/image4.0.png" alt="Asset " style="width:100%;height:auto;object-fit:fill; display:block;"></td>
-      <td><strong><a href="https://github.com/LudovicGardy/app_asset_management">Asset Management</a></strong><br>A financial management application that helps users track and optimize their savings and investments​. </td>
-    </tr>
-  </tbody>
-</table>
-
 
 ### 📊 Inferential Statistics
 
@@ -129,58 +121,48 @@ A brief summary of some publicly shareable projects I have developed is presente
     </tr>
     <tr>
       <td><img src="images/section3/image2.jpg" alt="meta_analysis_alzheimer" style="width:100%;height:auto;object-fit:fill; display:block;"></td>
-      <td><strong><a href="https://github.com/LudovicGardy/meta_analysis_alzheimer">Alzhimer Meta Analysis</a></strong><br>This program allows users to reproduce the meta-analysis results from [L. Gardy et al., 2021] and [S. Joubert et al., 2021], or to perform new meta-analyses on other data using the same process and code.</td>
+      <td><strong><a href="https://github.com/LudovicGardy/meta_analysis_alzheimer">Alzheimer Meta-Analysis</a></strong><br>This program allows users to reproduce the meta-analysis results from [L. Gardy et al., 2021] and [S. Joubert et al., 2021], published in Neuropsychology Review, or to perform new meta-analyses on other data using the same process and code.</td>
     </tr>
   </tbody>
 </table>
 
-### 🌐 Web App
+<details>
+<summary><strong>🗄️ Earlier side projects (Streamlit)</strong></summary>
+<br>
 
-<table width="100%">
-  <thead>
-    <tr>
-      <th width="25%">Project</th>
-      <th width="75%">Description</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><img src="images/section4/image2.png" alt="webapp_sotisanalytics_front" style="width:100%; height:auto;object-fit:cover;display: block;"></td>
-      <td><strong><a href="https://github.com/LudovicGardy/webapp_sotisanalytics_front">Sotis Analytics Frontend</a></strong><br>This repository contains the code for the frontend of the Sotis Analytics website, providing the user interface and interaction elements.</td>
-    </tr>
-    <tr>
-      <td><img src="images/section4/image1.png" alt="webapp_sotisanalytics_back" style="width:100%; height:auto;object-fit:cover;display: block;"></td>
-      <td><strong><a href="https://github.com/LudovicGardy/webapp_sotisanalytics_back">Sotis Analytics Backend</a></strong><br>This repository contains the code for the backend of the Sotis Analytics website, handling server-side logic, database interactions, and API endpoints.</td>
-    </tr>
-  </tbody>
-</table>
+- [Game of Life](https://github.com/LudovicGardy/game_of_life): Conway's cellular automaton.
+- [Multi-output models](https://github.com/LudovicGardy/app_multi_output_models): a Streamlit tool to explore regression with several target columns.
+- [SCI Strategy](https://github.com/LudovicGardy/app_immo_sci_vs_perso): personal purchase versus holding and SCI, for a real estate investment.
+- [Asset Management](https://github.com/LudovicGardy/app_asset_management): tracking savings and investments.
+- [Sotis Immobilier](https://github.com/LudovicGardy/app_sotisimmo) and its [ETL](https://github.com/LudovicGardy/app_sotisimmo_ETL): French real estate prices from public data.
+- [Business Status](https://github.com/LudovicGardy/app_business_status): first version of the SASU or EURL comparison, now Sotis Dirigeant.
+- [Team Picker](https://github.com/LudovicGardy/app_teampicker) and [Let's Dine](https://github.com/LudovicGardy/app_lets_have_dinner): small everyday apps.
 
-## Github Contributions
+</details>
+
+## GitHub Contributions
+
 <table>
   <tr>
     <td>
-      <a href="https://github.com/LudovicGardy/github-readme-stats"> <img src="https://github-readme-stats.vercel.app/api?username=LudovicGardy&hide_border=true&show_icons=true" alt="LudovicGardy GitHub Stats" /> </a>
+      <a href="https://github.com/anuraghazra/github-readme-stats"><img src="https://github-readme-stats.vercel.app/api?username=LudovicGardy&hide_border=true&show_icons=true" alt="LudovicGardy GitHub Stats" /></a>
     </td>
     <td>
-      <a href="https://github.com/LudovicGardy/github-readme-stats"> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LudovicGardy&hide_border=true&langs_count=8&layout=compact" alt="Top Languages" /> </a>
+      <a href="https://github.com/anuraghazra/github-readme-stats"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LudovicGardy&hide_border=true&langs_count=8&layout=compact" alt="Top Languages" /></a>
     </td>
   </tr>
   <tr>
     <td colspan=2 align="center">
-      <a href="https://git.io/streak-stats"> <img src="http://github-readme-streak-stats.herokuapp.com?user=LudovicGardy&hide_border=true&background=f6f8fa&currStreakLabel=000000&date_format=j%20M%5B%20Y%5D" alt="LudovicGardy GitHub Readme Streak Stats" /> </a>
+      <a href="https://github.com/DenverCoder1/github-readme-streak-stats"><img src="https://streak-stats.demolab.com?user=LudovicGardy&hide_border=true&background=f6f8fa&currStreakLabel=000000&date_format=j%20M%5B%20Y%5D" alt="LudovicGardy GitHub Streak Stats" /></a>
     </td>
   </tr>
 </table>
 
-## Github Trophies
-[![trophy](https://github-profile-trophy.vercel.app/?username=LudovicGardy)](https://github.com/ryo-ma/github-profile-trophy)
+## Find me
 
-<!-- [![Ludovic's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=LudovicGardy&theme=tokyo-night)](https://github.com/LudovicGardy/github-readme-activity-graph) -->
-
-
-## Author
 - LinkedIn: [Ludovic Gardy](https://www.linkedin.com/in/ludovic-gardy/)
-- Website: [Sotis A.I.](https://www.sotisai.com)
-- Doctoral thesis: [PDF](http://thesesups.ups-tlse.fr/5164/1/2021TOU30190.pdf)
-<h6 align="left"><img src="https://komarev.com/ghpvc/?username=LudovicGardy&label=COUNTER&color=0e75b6&style=flat" alt="chclopes" /><br><!--<i>This counter was added on 14-08-2024</i>--></h6>
+- Website: [Sotis AI](https://www.sotisai.com), with 31 documented projects in the [portfolio](https://www.sotisai.com/portfolio/)
+- PhD thesis: [theses.fr](https://theses.fr/2021TOU30190)
+- Publications: [ORCID](https://orcid.org/0000-0002-2977-8831)
 
+<h6 align="left"><img src="https://komarev.com/ghpvc/?username=LudovicGardy&label=COUNTER&color=0e75b6&style=flat" alt="profile views" /></h6>
